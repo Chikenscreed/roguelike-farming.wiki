@@ -14,7 +14,7 @@ The core idea is 2D Topdown Rougelike Game, where the player builds his way thro
 
 Time Tracking:
 
-Jasmin: 10h 14m
+Jasmin: 13h 14m
 
 Devrim: 5h 34m
 
