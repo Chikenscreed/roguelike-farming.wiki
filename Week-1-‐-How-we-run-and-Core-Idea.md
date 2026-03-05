@@ -15,7 +15,7 @@ Time Tracking:
 
 Jasmin: 13h 44m
 
-Devrim: 13h 22m
+Devrim: 13h 32m
 
 Leonhard:
 
