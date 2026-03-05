@@ -17,12 +17,16 @@ Jasmin: 13h 44m
 
 Devrim: 13h 32m
 
-Leonhard:
+Leonhard: 7h 50min
 
 
 What does our Prototype include?:
 
-For our first functional prototype we went for rapidly developing the core features of our game. For visuals we used placeholders, that will be replaced with our own assets when we decide about the design and aesthetics of the game. First when you load into the game you land in our main menu.
+For our first functional prototype we went for rapidly developing the core features of our game. For visuals we used placeholders, that will be replaced with our own assets when we decide about the design and aesthetics of the game. 
+
+First when you load into the game you land in our main menu:
+
+![alt](url)
 
 - TileSystem:
 > - DungeonBuilder: A 3x3 grid where DungeonRoomTiles can be placed to your hearts content. The exit is pregenerated
