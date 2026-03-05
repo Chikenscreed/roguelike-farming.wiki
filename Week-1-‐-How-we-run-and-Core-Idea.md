@@ -9,7 +9,7 @@ Each week per person: 7.5h
 
 Core Game Idea:
 
-The core idea is a 2D Topdown Rougelike Game, where the player builds his way through the dungeon with tiles. These Tiles can be dropped by enemies as well as can be crafted using self grown and collected crops. Crops can be attained by farming them yourself in your base. 
+The core idea is a 2D Topdown Roguelike Game, where the player builds his way through the dungeon with tiles. These Tiles can be dropped by enemies as well as can be crafted using self grown and collected crops. Crops can be attained by farming them yourself in your base. 
 
 Time Tracking:
 
