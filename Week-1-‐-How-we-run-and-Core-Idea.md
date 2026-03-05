@@ -30,3 +30,8 @@ For our first functional prototype we went for rapidly developing the core featu
 > - Tiles: have different entrances and may contain a chest, the exit or an enemy
 > - Player traverses the dungeon they previously build. Meaning if the player wants to go through a door but there is no entrance in the next room corresponding, the player cannot go through there
 > - Complementary, if the player walks through an entrance with no room behind it, they fall into the void and get teleported back to the middle of the previous room
+
+- Farming Base:
+> - Soil: The only place where you can plant seeds
+> - Planting: when the player is on soil he can plant a seed (right now by pressing the E Key)
+> - Growing: The crops can grow. Right now you can grow all crops by pressing a button. This will be changed in the future
