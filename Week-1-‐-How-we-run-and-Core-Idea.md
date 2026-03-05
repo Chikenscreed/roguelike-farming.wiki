@@ -9,12 +9,11 @@ Each week per person: 7.5h
 
 Core Game Idea:
 
-The core idea is 2D Topdown Rougelike Game, where the player builds his way through the dungeon with tiles which he acquires trough farming crops in his base
-
+The core idea is a 2D Topdown Rougelike Game, where the player builds his way through the dungeon with tiles. These Tiles can be dropped by enemies as well as can be crafted using self grown and collected crops. Crops can be attained by farming them yourself in your base. 
 
 Time Tracking:
 
-Jasmin: 13h 14m
+Jasmin: 13h 44m
 
 Devrim: 13h 22m
 
