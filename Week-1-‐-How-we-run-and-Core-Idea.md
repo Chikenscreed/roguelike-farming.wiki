@@ -24,7 +24,7 @@ What does our Prototype include?
 
 - TileSystem:
 > - DungeonBuilder: A 3x3 grid where DungeonRoomTiles can be placed to your hearts content. The exit is pregenerated
-> - Tiles placeably via drag and drop. With right click the tile can be removed
+> - Tiles placeable via drag and drop. With right click the tile can be removed
 > - Tiles: have different entrances and may contain a chest, the exit or an enemy
 > - Player traverses the dungeon they previously build. Meaning if the player wants to go through a door but there is no entrance in the next room corresponding, the player cannot go through there
 > - Complementary, if the player walks through an entrance with no room behind it, they fall into the void and get teleported back to the middle of the previous room
