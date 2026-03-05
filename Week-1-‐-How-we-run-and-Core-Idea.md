@@ -35,3 +35,4 @@ For our first functional prototype we went for rapidly developing the core featu
 > - Soil: The only place where you can plant seeds
 > - Planting: when the player is on soil he can plant a seed (right now by pressing the E Key)
 > - Growing: The crops can grow. Right now you can grow all crops by pressing a button. This will be changed in the future
+> - Dungeon: You can enter the dungeon from the base. Right now only via a button. This will be changed in the future.
