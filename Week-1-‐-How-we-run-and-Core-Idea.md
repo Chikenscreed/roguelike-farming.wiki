@@ -38,7 +38,7 @@ After that you can click on enter the dungeon to brought to this building screen
 
 ![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Builder-Week-1-ver2.png?raw=true)
 
-Then you can click submit dungeon and it spawns you into the dungeon and you can go explore!!! Though to admit it theres not much to discover yet but some grotesque static creature (future enemies) and maybe a room with a treasure ;). And of course our goal the star touching it brings you back into the homebase restarting the game loop Here some more pictures:
+Then you can click submit dungeon and it spawns you into the dungeon and you can go explore!!! Though to admit it theres not much to discover yet but some grotesque static creature (future enemies) and maybe a room with a treasure ;). And of course our goal the star touching it brings you back into the homebase restarting the game loop. Here some more pictures:
 
 ![Dungeon-Spawn-Week-1](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Spawn-Week-1.png?raw=true)
 
