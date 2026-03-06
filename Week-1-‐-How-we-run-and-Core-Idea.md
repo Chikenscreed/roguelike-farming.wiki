@@ -26,25 +26,25 @@ For our first functional prototype we went for rapidly developing the core featu
 
 First when you load into the game you land in our main menu:
 
-![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Menu-Week-1.png?raw=true)
+![Menu-Week-1](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Menu-Week-1.png?raw=true)
 
 Then after you klick on start you land in the home area. This is the area were the player starts dungeon runs from and where he comes back to after each run. Here the player also can plant the crops:
 
-![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Home-Base-Week-1.png?raw=true)
+![Home-Base-Week-1](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Home-Base-Week-1.png?raw=true)
 
 After that you can click on enter the dungeon to brought to this building screen. Here the player needs to build his way to the end room marked by the star at the moment. The current starting point is on the upper left corner. Tiles can be placed by dragging them in, they snap in place where let go. This way the player can build his way through the dungeon:
 
-![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Builder-Week-1.png?raw=true)
+![Dungeon-Builder-Week-1](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Builder-Week-1.png?raw=true)
 
-![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Builder-Week-1-ver2.png?raw=true)
+![Dungeon-Builder-Week-1-ver2](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Builder-Week-1-ver2.png?raw=true)
 
 Then you can click submit dungeon and it spawns you into the dungeon and you can go explore!!! Though to admit it theres not much to discover yet but some grotesque static creature (future enemies) and maybe a room with a treasure ;). And of course our goal the star touching it brings you back into the homebase restarting the game loop. Here some more pictures:
 
 ![Dungeon-Spawn-Week-1](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Spawn-Week-1.png?raw=true)
 
-![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Treasure-Week-1.png?raw=true)
+![Dungeon-Treasure-Week-1](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Treasure-Week-1.png?raw=true)
 
-![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Goal-Week-1.png?raw=true)
+![Dungeon-Goal-Week-1](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Goal-Week-1.png?raw=true)
 
 - TileSystem:
 > - DungeonBuilder: A 3x3 grid where DungeonRoomTiles can be placed to your hearts content. The exit is pregenerated
