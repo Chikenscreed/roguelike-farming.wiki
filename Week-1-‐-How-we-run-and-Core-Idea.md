@@ -32,6 +32,12 @@ Then after you klick on start you land in the home area. This is the area were t
 
 ![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Home-Base-Week-1.png?raw=true)
 
+After that we can click on enter the dungeon to brought to this building screen. Here the player needs to build his way to the end room marked by the star at the moment. The current starting point is on the upper left corner. Tiles can be placed by dragging them in, they snap in place where let go. This way the player can build his way through the dungeon:
+
+![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Builder-Week-1.png?raw=true)
+
+![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Builder-Week-1-ver2.png?raw=true)
+
 - TileSystem:
 > - DungeonBuilder: A 3x3 grid where DungeonRoomTiles can be placed to your hearts content. The exit is pregenerated
 > - Tiles placeable via drag and drop. With right click the tile can be removed
