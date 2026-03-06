@@ -26,7 +26,7 @@ For our first functional prototype we went for rapidly developing the core featu
 
 First when you load into the game you land in our main menu:
 
-![alt](https://github.com/Chikenscreed/roguelike-farming/blob/pictures-for-blog/pictures-for-blog/Screenshot%202026-03-06%20010210.png?raw=true)
+![Menu-Week-1.png](https://github.com/Chikenscreed/roguelike-farming/blob/pictures-for-blog/pictures-for-blog/Screenshot%202026-03-06%20010210.png?raw=true)
 
 
 - TileSystem:
