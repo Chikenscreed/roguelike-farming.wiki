@@ -26,7 +26,7 @@ For our first functional prototype we went for rapidly developing the core featu
 
 First when you load into the game you land in our main menu:
 
-[[pictures\Home-Base-Week-1.png]]
+![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Screenshot%202026-03-06%20010210.png?raw=true)
 
 Then after you klick on start you land in the home area. This is the area were the player starts dungeon runs from and where he comes back to after each run. Here the player also can plant the crops:
 
