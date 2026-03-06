@@ -26,7 +26,7 @@ For our first functional prototype we went for rapidly developing the core featu
 
 First when you load into the game you land in our main menu:
 
-[Menu-Week-1.png]
+![Menu-Week-1.png](url)
 
 Then after you klick on start you land in the home area. This is the area were the player starts dungeon runs from and where he comes back to after each run. Here the player also can plant the crops:
 
