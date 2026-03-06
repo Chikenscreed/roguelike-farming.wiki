@@ -24,11 +24,11 @@ What does our Prototype include?:
 
 For our first functional prototype we went for rapidly developing the core features of our game. For visuals we used placeholders, that will be replaced with our own assets when we decide about the design and aesthetics of the game. 
 
-First when you load into the game you land in our main menu:
+First when you load into the game you land in our main menu. Its visually bland until now but functional, but of course well make it pretty later:
 
 ![Menu-Week-1](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Menu-Week-1.png?raw=true)
 
-Then after you klick on start you land in the home area. This is the area were the player starts dungeon runs from and where he comes back to after each run. Here the player also can plant the crops:
+Then after you click start you land in the home area. This is the area were the player starts dungeon runs from and where he comes back to after each run. Here the player also can plant the crops:
 
 ![Home-Base-Week-1](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Home-Base-Week-1.png?raw=true)
 
