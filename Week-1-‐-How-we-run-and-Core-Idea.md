@@ -25,8 +25,8 @@ What does our Prototype include?:
 For our first functional prototype we went for rapidly developing the core features of our game. For visuals we used placeholders, that will be replaced with our own assets when we decide about the design and aesthetics of the game. 
 
 First when you load into the game you land in our main menu:
+<img width="1117" height="582" alt="Screenshot 2026-03-06 010210" src="https://github.com/user-attachments/assets/ffcd9742-6176-493b-88e2-12774e5794b2" />
 
-![alt](url)
 
 - TileSystem:
 > - DungeonBuilder: A 3x3 grid where DungeonRoomTiles can be placed to your hearts content. The exit is pregenerated
