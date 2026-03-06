@@ -32,11 +32,13 @@ Then after you klick on start you land in the home area. This is the area were t
 
 ![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Home-Base-Week-1.png?raw=true)
 
-After that we can click on enter the dungeon to brought to this building screen. Here the player needs to build his way to the end room marked by the star at the moment. The current starting point is on the upper left corner. Tiles can be placed by dragging them in, they snap in place where let go. This way the player can build his way through the dungeon:
+After that you can click on enter the dungeon to brought to this building screen. Here the player needs to build his way to the end room marked by the star at the moment. The current starting point is on the upper left corner. Tiles can be placed by dragging them in, they snap in place where let go. This way the player can build his way through the dungeon:
 
 ![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Builder-Week-1.png?raw=true)
 
 ![alt](https://github.com/Chikenscreed/roguelike-farming/raw/pictures-for-blog/pictures-for-blog/Dungeon-Builder-Week-1-ver2.png?raw=true)
+
+Then you can click submit dungeon and it spawns you into the dungeon and you can go explore!!! Though to admit it theres not much to discover yet but some grotesque static creature (future enemies) and maybe a room with a treasure ;). Here some more pictures:
 
 - TileSystem:
 > - DungeonBuilder: A 3x3 grid where DungeonRoomTiles can be placed to your hearts content. The exit is pregenerated
@@ -50,3 +52,10 @@ After that we can click on enter the dungeon to brought to this building screen.
 > - Planting: when the player is on soil he can plant a seed (right now by pressing the E Key)
 > - Growing: The crops can grow. Right now you can grow all crops by pressing a button. This will be changed in the future
 > - Dungeon: You can enter the dungeon from the base. Right now only via a button. This will be changed in the future.
+
+- Charakter Movement:
+> - WASD for going up, down, left and right
+> - e for interacting and planting crops
+> - space bar for DASH
+> - Dashing makes you not collide with enemies Yay!
+> - changing direction of sprite determined by direction he walks in (left and right only rn)
