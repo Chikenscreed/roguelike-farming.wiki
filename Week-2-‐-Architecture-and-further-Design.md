@@ -1,6 +1,6 @@
 Time Tracking:
 
-Jasmin:
+Jasmin: 3h
 
 Devrim: 
 
