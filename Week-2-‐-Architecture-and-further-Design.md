@@ -1,6 +1,6 @@
 Time Tracking:
 
-Jasmin: 3h 15m
+Jasmin: 6h 15m
 
 Devrim: 
 
