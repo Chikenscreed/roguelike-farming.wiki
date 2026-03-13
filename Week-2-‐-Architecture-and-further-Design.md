@@ -7,6 +7,13 @@ Devrim: 5h 49m
 Leonhard: 8h 23min
 
 
+In week two we cleared up our architecture following the composition pattern of Godot.
+
+Also we added the hp bar for player and enemy and that player and enemy can damage each other.
+
+If the player is damaged he flashes up for a split second and is knocked back.
+
+
 ## Changes:
 
 Tile Data reworked: 
