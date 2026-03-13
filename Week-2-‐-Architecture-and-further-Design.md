@@ -27,5 +27,16 @@ HP Bar added:
 - player and Enemy have a HP bar now and can damage each other
 - player flashes up for a split second when damaged
 
-Architecture Cleanup:
-- architecture was cleaned up to follow composition pattern which is best practice in Godot
+More components:
+- many of the existing featues has been taken apart into components cause they where to intertwined
+
+refactoring:
+- some code was difficult to understand and sometimes useless. had to fix it 
+
+player interaction:
+- player can dash
+- player can attack with left mouse click rn (no animation)
+
+visual feedback:
+- added mini health bar for enemies and player
+- added flashing effect when taking damage for enemies and player
