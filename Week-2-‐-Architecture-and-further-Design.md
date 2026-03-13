@@ -7,7 +7,8 @@ Devrim: 5h 49m
 Leonhard: 8h 23min
 
 
-Changes:
+## Changes:
+
 Tile Data reworked: 
 - Tiles now have Styles: used for the base visualisation. Intended to have specific enemies based on the Style
 - Entrances nor represented as Numbers: enables rotating due to bitshifts
