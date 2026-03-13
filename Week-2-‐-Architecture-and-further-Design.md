@@ -17,9 +17,16 @@ If the player is damaged he flashes up for a split second and is knocked back.
 ## Changes:
 
 Tile Data reworked: 
-- Tiles now have Styles: used for the base visualisation. Intended to have specific enemies based on the Style
-- Entrances nor represented as Numbers: enables rotating due to bitshifts
+- tiles now have Styles: used for the base visualisation. Intended to have specific enemies based on the Style
+- entrances nor represented as Numbers: enables rotating due to bitshifts
 
 Dungeonbuilder adjusted:
 - grid is now generated instead of being hard coded: Enables us to have the player upgrade the builder for longer runs
 - tiles in player inventory now generated as placable tiles
+
+HP Bar added:
+- player and Enemy have a HP bar now and can damage each other
+- player flashes up for a split second when damaged
+
+Architecture Cleanup:
+- architecture was cleaned up to follow composition pattern which is best practice in Godot
