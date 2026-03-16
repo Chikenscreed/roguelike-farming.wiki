@@ -13,7 +13,7 @@ Also we added the hp bar for player and enemy and that player and enemy can dama
 If the player is damaged he flashes up for a split second and is knocked back.
 
 
-## Changes:
+## Changelog:
 
 Tile Data reworked: 
 - tiles now have Styles: used for the base visualisation. Intended to have specific enemies based on the Style
