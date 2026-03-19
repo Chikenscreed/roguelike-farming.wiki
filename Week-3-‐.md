@@ -1,10 +1,10 @@
 Time Tracking:
 
-Jasmin: 7,5h
+Jasmin: 7h 30 min
 
 Devrim: 
 
-Leonhard: 2h
+Leonhard: 7h 30 min
 
 ## Changelog:
 
