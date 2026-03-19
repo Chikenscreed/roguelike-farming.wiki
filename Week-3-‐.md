@@ -9,13 +9,15 @@ Leonhard: 2h
 ## Changelog:
 
 Dungeon Builder/ Dungeon Frame:
-- POI Tiles werden nun generiert. Momentan nur Kisten. Anzahl orientiert sich an der Größe des Dungeon Frames
-- Bug gefixed bei dem gedrehte Auswahl-Tiles ihre rotation nicht an die im Frame platzierten Tiles weitergegeben haben
-
+- POI tiiles are now generated. currently only chests. Number of POI Tiles dependened on size of Dungeon frame
+- Bug fixed where rotation isn't transfered when Tile is placed on Dungeon Frame
+- Different TileStyle Placeholder available. Needs finished sprites tho
 
 SkillTree
-- Skills haben eine Resource Struktur um neue Skills per Composition zu erstellen
-- Skills werden mit generierten Lienien verbunden
-- nicht aktivierte Skills werden ausgegraut
-- Linien ausgehend von aktivierten Skills werden blau gefärbt
-- Skills können nur freigeschaltet werden, wenn ein vorheriger Skill freigeschaltet wurde (ausßer Anfangsskill)
+- Skills have resource structure to create new Skills via composition
+- Skills in SkillTree connected via drawn lines
+- not activated skills are grayed out, activation removes this
+- lines emitted from activated Skills are colored blue
+- Skills can only be activated if at least on previous connecting skill is activated. Exception: Starting Skill
+- Skills get saved in player inventory -> Skill Tree remembers which skills are activated
+- current skills only influence dungeon frame dimensions
