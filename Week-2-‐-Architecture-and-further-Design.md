@@ -4,7 +4,7 @@ Jasmin: 6h 15m
 
 Devrim: 5h 49m
 
-Leonhard: 8h 23min
+Leonhard: 8h 23m
 
 
 In week two we focused on cleaning up our architecture following the composition pattern.
