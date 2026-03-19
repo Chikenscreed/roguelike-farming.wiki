@@ -6,6 +6,14 @@ Devrim:
 
 Leonhard: 7h 30m
 
+This week was all about enhancing replayability of our game with the help of game patterns.
+
+We added an skill tree facilitating a feeling of progression.
+
+Furthermore we started including area variations in the dungeon to provide a more diverse and explore like game experience.
+
+ 
+
 ## Changelog:
 
 Dungeon Builder/ Dungeon Frame:
