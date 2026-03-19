@@ -17,7 +17,7 @@ Jasmin: 13h 44m
 
 Devrim: 13h 32m
 
-Leonhard: 7h 50min
+Leonhard: 7h 50m
 
 
 What does our Prototype include?:
