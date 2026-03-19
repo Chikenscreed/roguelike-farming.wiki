@@ -18,6 +18,8 @@ Then we also laid the foundation for item drops when enemmies are killed though 
 
 On the visual side of things we made the base doungeon tiles prettier as well as the base tiles (base tiles are not used yet) and added tiles for a forest dungeon area and a vulcano dungeon area.
 
+Also we added in another charakter model and animations yayy!
+
  
 
 ## Changelog:
