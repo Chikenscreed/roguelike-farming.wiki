@@ -11,7 +11,14 @@ Leonhard: 2h
 Dungeon Builder/ Dungeon Frame:
 - POI tiiles are now generated. currently only chests. Number of POI Tiles dependened on size of Dungeon frame
 - Bug fixed where rotation isn't transfered when Tile is placed on Dungeon Frame
-- Different TileStyle Placeholder available. Needs finished sprites tho
+- Different TileStyle Placeholder available. Needs finished sprites tho!
+
+
+![pic](https://github.com/Chikenscreed/roguelike-farming/blob/pictures-for-blog/pictures-for-blog/POI_DifferentTileStyle_DungeonBuilder.png)
+
+
+![pic](https://github.com/Chikenscreed/roguelike-farming/blob/pictures-for-blog/pictures-for-blog/DefaultRoom.png)
+![pic](https://github.com/Chikenscreed/roguelike-farming/blob/pictures-for-blog/pictures-for-blog/differentTileStyle.png)
 
 SkillTree
 - Skills have resource structure to create new Skills via composition
@@ -21,3 +28,6 @@ SkillTree
 - Skills can only be activated if at least on previous connecting skill is activated. Exception: Starting Skill
 - Skills get saved in player inventory -> Skill Tree remembers which skills are activated
 - current skills only influence dungeon frame dimensions
+
+![pic](https://github.com/Chikenscreed/roguelike-farming/blob/pictures-for-blog/pictures-for-blog/lockedSkillWithDesc.png)
+![pic](https://github.com/Chikenscreed/roguelike-farming/blob/pictures-for-blog/pictures-for-blog/activatedSkill.png)
