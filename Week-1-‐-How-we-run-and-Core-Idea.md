@@ -5,7 +5,7 @@ AI should not be used for graphics or music.
 
 Time:
 
-Each week per person: 7.5h
+Each week per person: 7h 30m
 
 Core Game Idea:
 
