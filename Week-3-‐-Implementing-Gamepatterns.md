@@ -12,7 +12,7 @@ We added an skill tree facilitating a feeling of progression.
 
 Furthermore we started including area variations in the dungeon to provide a more diverse and explore like game experience.
 
-And we added an charakter editor for more of a creative customizing feeling.
+And we added an charakter editor based of an assetpack for more of a creative customizing feeling.
 
 Then we also laid the foundation for item drops when enemmies are killed though this is not completely finished.
 
