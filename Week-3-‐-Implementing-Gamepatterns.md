@@ -12,6 +12,12 @@ We added an skill tree facilitating a feeling of progression.
 
 Furthermore we started including area variations in the dungeon to provide a more diverse and explore like game experience.
 
+And we added an charakter editor for more of a creative customizing feeling.
+
+Then we also laid the foundation for item drops when enemmies are killed though this is not completely finished.
+
+On the visual side of things we made the base doungeon tiles prettier as well as the base tiles (base tiles are not used yet) and added tiles for a forest dungeon area and a vulcano dungeon area.
+
  
 
 ## Changelog:
