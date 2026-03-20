@@ -2,7 +2,7 @@ Time Tracking:
 
 Jasmin: 7h 30m
 
-Devrim: 
+Devrim: 11h 8m
 
 Leonhard: 7h 30m
 
@@ -47,3 +47,12 @@ SkillTree
 
 ![pic](https://github.com/Chikenscreed/roguelike-farming/blob/pictures-for-blog/pictures-for-blog/lockedSkillWithDesc.png)
 ![pic](https://github.com/Chikenscreed/roguelike-farming/blob/pictures-for-blog/pictures-for-blog/activatedSkill.png)
+
+Character Creator
+- Player can choose from a handful sprites
+- Sprites are persistant to the player
+
+Animations
+- added movement animation
+- added idle animation
+- added dashing animation
