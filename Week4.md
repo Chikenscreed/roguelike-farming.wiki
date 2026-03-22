@@ -16,3 +16,6 @@ DungeonBuilder:
 Collectable Items:
 - Items have resources to store their data
 - pickableItems scene: Add the resource to collect the item. Item gets automatically added to player inventory
+
+SkillTree:
+- Skills can have required items to unlock them
