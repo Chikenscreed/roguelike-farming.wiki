@@ -1,4 +1,6 @@
-Jasmin: 3,5h
+Jasmin: 5,5h
+Devrim: 
+Leo: 
 
 Changelog
 
