@@ -1,5 +1,7 @@
-Jasmin: 5,5h
+Jasmin: 8h
+
 Devrim: 
+
 Leo: 
 
 Changelog
@@ -19,3 +21,10 @@ Collectable Items:
 
 SkillTree:
 - Skills can have required items to unlock them
+
+Analysis:
+- exel of the following events:
+> - tilesPlaced
+> - RoomsTraversed
+> - playerGotHit
+> - playerDeath
