@@ -1,6 +1,6 @@
 Jasmin: 8h
 
-Devrim: 
+Devrim: 4h
 
 Leo: 
 
