@@ -1,4 +1,4 @@
-Jasmin: 8h
+Jasmin: 10h
 
 Devrim: 4h
 
@@ -28,3 +28,6 @@ Analysis:
 > - RoomsTraversed
 > - playerGotHit
 > - playerDeath
+
+reworked POI Tile placement:
+Algorithm is more complex then thought. Currently our attempts were not successfull so far 
