@@ -1,4 +1,4 @@
-Jasmin: 10h
+Jasmin: 10h 0m
 
 Devrim: 10h 43m
 
