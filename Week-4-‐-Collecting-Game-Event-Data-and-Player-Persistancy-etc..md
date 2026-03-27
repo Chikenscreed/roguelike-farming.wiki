@@ -2,7 +2,7 @@ Jasmin: 10h 0m
 
 Devrim: 10h 43m
 
-Leo: 7h 30m
+Leo: 7h 23m
 
 ## Changelog:
 
