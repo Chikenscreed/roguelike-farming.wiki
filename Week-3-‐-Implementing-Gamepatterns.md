@@ -22,7 +22,6 @@ Also we added in another charakter model and animations yayy!
 
  
 
-## Changelog:
 
 Dungeon Builder/ Dungeon Frame:
 - POI tiiles are now generated. currently only chests. Number of POI Tiles dependened on size of Dungeon frame
