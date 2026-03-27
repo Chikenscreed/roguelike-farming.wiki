@@ -1,6 +1,6 @@
 Jasmin: 10h
 
-Devrim: 4h
+Devrim: 10h 43m
 
 Leo: 
 
@@ -31,3 +31,15 @@ Analysis:
 
 reworked POI Tile placement:
 Algorithm is more complex then thought. Currently our attempts were not successfull so far 
+
+Player:
+- added Sword Attack with Animation
+- added animation for placing soil with a hoe
+
+Farming Base: 
+- changed Soil to be placed by the player
+
+Enemies:
+- enemy now follow the player
+- when near enough the enemies attack
+- enemies now drop loot which you can pick up
