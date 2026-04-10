@@ -10,8 +10,7 @@ The farming system has also been fundamentally overhauled and is now directly li
 
 Also we created the final presentation and got a build of the first prototype available to compare to the vurrent version.
 
-Changelog:
-
+## Changelog:
 Enemy:
 - now drops Tiles for player to use in Dungeon Builder
 
