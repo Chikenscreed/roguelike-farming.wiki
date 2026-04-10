@@ -1,8 +1,8 @@
-Jasmin: 2,5h
+Jasmin: 2h 30m
 
-Devrim: 5h 23 min
+Devrim: 5h 23m
 
-Leo: 2h 10 min
+Leo: 2h 10m
 
 Changelog:
 
