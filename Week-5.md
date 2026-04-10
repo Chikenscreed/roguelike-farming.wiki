@@ -2,6 +2,8 @@ Jasmin: 2,5h
 
 Devrim: 5h 23 min
 
+Leo: 2h 10 min
+
 Changelog:
 
 Enemy:
